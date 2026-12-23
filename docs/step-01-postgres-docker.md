@@ -1,6 +1,6 @@
 # Step 1: Postgres in Docker
 
-**Status:** built and run by Abhishek on 2026-12-23. Not committed to Git yet.
+**Status:** built and run by Abhishek on 2026-12-23. Committed to Git and pushed to GitHub.
 
 ## What this step will add
 
@@ -15,7 +15,7 @@ It is the payments app's own database, and the source of all data in the later s
 - [x] `docker-compose.yml` is written
 - [x] `docker compose ps` shows `healthy`
 - [ ] Data survives `docker compose down` followed by `up`
-- [ ] The work is committed to Git
+- [x] The work is committed to Git
 
 ## Results and problems solved
 

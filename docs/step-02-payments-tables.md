@@ -1,6 +1,6 @@
 # Step 2: Customers, merchants and payments tables
 
-**Status:** built and run by Abhishek on 2026-12-23. Not committed to Git yet.
+**Status:** built and run by Abhishek on 2026-12-23. Committed to Git and pushed to GitHub.
 
 ## What this step adds
 
@@ -28,7 +28,7 @@ docker compose exec -T postgres psql -U paystream -v ON_ERROR_STOP=1 --single-tr
 - [x] `sql/001_schema.sql` is written
 - [x] `\dt` lists the three tables
 - [x] The first payment is in, and bad data is rejected
-- [ ] The work is committed to Git
+- [x] The work is committed to Git
 
 ## Results and problems solved
 
