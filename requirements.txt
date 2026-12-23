@@ -1,0 +1,2 @@
+# Python library that talks to Postgres ([binary] = ready-built, nothing to compile)
+psycopg[binary]==3.3.11

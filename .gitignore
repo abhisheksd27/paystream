@@ -1,0 +1,4 @@
+# Python virtual environment, recreated from requirements.txt
+.venv/
+# Compiled files that Python makes by itself
+__pycache__/
